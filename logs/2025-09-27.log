@@ -1,0 +1,36 @@
+2025-09-27 12:10:15 - INFO - DataProcessing Intialized
+2025-09-27 12:10:15 - INFO - Data loaded sucesfully for Data Processing
+2025-09-27 12:10:15 - INFO - Filtered users sucesfully...
+2025-09-27 12:10:16 - INFO - Scalind done for Processing 
+2025-09-27 12:10:16 - INFO - Encoding done for Users and Anime
+2025-09-27 12:10:16 - INFO - Data splitted sucesfullyy
+2025-09-27 12:10:16 - INFO - user2user_encoded saved sucesfully in processed directory
+2025-09-27 12:10:16 - INFO - user2user_decoded saved sucesfully in processed directory
+2025-09-27 12:10:16 - INFO - anim2anime_encoded saved sucesfully in processed directory
+2025-09-27 12:10:16 - INFO - anim2anime_decoded saved sucesfully in processed directory
+2025-09-27 12:10:18 - INFO - ALl the training testing data as well as rating_df is saved now..
+2025-09-27 12:10:48 - INFO - DF AND SYNOPSIS_Df saved sucesfullyy...
+2025-09-27 12:10:48 - INFO - Data Processing Pipeline Run sucesfully .... Congrats
+2025-09-27 12:10:59 - INFO - DataProcessing Intialized
+2025-09-27 12:11:00 - INFO - Data loaded sucesfully for Data Processing
+2025-09-27 12:11:00 - INFO - Filtered users sucesfully...
+2025-09-27 12:11:01 - INFO - Scalind done for Processing 
+2025-09-27 12:11:01 - INFO - Encoding done for Users and Anime
+2025-09-27 12:11:01 - INFO - Data splitted sucesfullyy
+2025-09-27 12:11:01 - INFO - user2user_encoded saved sucesfully in processed directory
+2025-09-27 12:11:01 - INFO - user2user_decoded saved sucesfully in processed directory
+2025-09-27 12:11:01 - INFO - anim2anime_encoded saved sucesfully in processed directory
+2025-09-27 12:11:01 - INFO - anim2anime_decoded saved sucesfully in processed directory
+2025-09-27 12:11:03 - INFO - ALl the training testing data as well as rating_df is saved now..
+2025-09-27 12:11:23 - INFO - DF AND SYNOPSIS_Df saved sucesfullyy...
+2025-09-27 12:11:23 - INFO - Data Processing Pipeline Run sucesfully .... Congrats
+2025-09-27 12:34:09 - INFO - Model Training
+2025-09-27 12:34:09 - INFO - Data loaded sucesfully for Model Trainig
+2025-09-27 12:34:09 - INFO - Succesfully read the YAML file
+2025-09-27 12:34:09 - INFO - Loaded configuration from config.yaml
+2025-09-27 12:34:10 - INFO - Model created sucesfully....
+2025-09-27 12:34:37 - INFO - Model training Completedd.....
+2025-09-27 12:34:37 - INFO - Model saved to artifacts/model\model.h5
+2025-09-27 12:34:37 - INFO - Extracting weights for user_embedding
+2025-09-27 12:34:37 - INFO - Extracting weights for anime_embedding
+2025-09-27 12:34:37 - INFO - User and Anime weights saved sucesfully....

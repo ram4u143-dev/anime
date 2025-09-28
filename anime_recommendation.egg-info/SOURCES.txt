@@ -1,0 +1,12 @@
+setup.py
+anime_recommendation.egg-info/PKG-INFO
+anime_recommendation.egg-info/SOURCES.txt
+anime_recommendation.egg-info/dependency_links.txt
+anime_recommendation.egg-info/requires.txt
+anime_recommendation.egg-info/top_level.txt
+config/__init__.py
+config/paths_config.py
+pipeline/__init__.py
+pipeline/training_pipeline.py
+utils/__init__.py
+utils/common_functions.py

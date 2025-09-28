@@ -1,0 +1,210 @@
+2025-09-14 16:04:08 - INFO - Succesfully read the YAML file
+2025-09-14 16:04:08 - INFO - Data Ingestion Started
+2025-09-14 16:04:08 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:04:11 - ERROR - Error while downloading data from GCP
+2025-09-14 16:04:11 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [24] with message: [Failed to download data]
+2025-09-14 16:04:11 - INFO - Data Ingestion DONE...
+2025-09-14 16:09:33 - INFO - Succesfully read the YAML file
+2025-09-14 16:09:33 - INFO - Data Ingestion Started
+2025-09-14 16:09:33 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:09:45 - ERROR - Error while downloading data from GCP
+2025-09-14 16:09:45 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [24] with message: [Failed to download data]
+2025-09-14 16:09:45 - INFO - Data Ingestion DONE...
+2025-09-14 16:10:36 - INFO - Succesfully read the YAML file
+2025-09-14 16:10:36 - INFO - Data Ingestion Started
+2025-09-14 16:10:36 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:10:48 - ERROR - Error while downloading data from GCP
+2025-09-14 16:10:48 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 16:10:48 - INFO - Data Ingestion DONE...
+2025-09-14 16:13:00 - INFO - Succesfully read the YAML file
+2025-09-14 16:13:00 - INFO - Data Ingestion Started
+2025-09-14 16:13:00 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:13:12 - ERROR - Error while downloading data from GCP
+2025-09-14 16:13:12 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 16:13:12 - INFO - Data Ingestion DONE...
+2025-09-14 16:14:50 - INFO - Succesfully read the YAML file
+2025-09-14 16:14:50 - INFO - Data Ingestion Started
+2025-09-14 16:14:50 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:14:50 - ERROR - Error while downloading data from GCP
+2025-09-14 16:14:50 - ERROR - CustomException : Error occurred in script: [c:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 16:14:50 - INFO - Data Ingestion DONE...
+2025-09-14 16:18:50 - INFO - Succesfully read the YAML file
+2025-09-14 16:18:50 - INFO - Data Ingestion Initialized
+2025-09-14 16:18:50 - INFO - Starting Data Ingestion Process...
+2025-09-14 16:18:50 - ERROR - Error while downloading data from GCP
+Traceback (most recent call last):
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py", line 27, in download_csv_from_gcp
+    client = storage.Client()
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\cloud\storage\client.py", line 247, in __init__
+    super(Client, self).__init__(
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\cloud\client\__init__.py", line 338, in __init__
+    _ClientProjectMixin.__init__(self, project=project, credentials=credentials)
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\cloud\client\__init__.py", line 286, in __init__
+    project = self._determine_default(project)
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\cloud\client\__init__.py", line 305, in _determine_default
+    return _determine_default_project(project)
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\cloud\_helpers\__init__.py", line 152, in _determine_default_project
+    _, project = google.auth.default()
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\auth\_default.py", line 651, in default
+    credentials, project_id = checker()
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\auth\_default.py", line 644, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\auth\_default.py", line 293, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\aenv\lib\site-packages\google\auth\_default.py", line 125, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File \u202aC:\Users\ATN\Desktop\Dataset\Movie recommed\googlecred.json was not found.
+2025-09-14 16:18:50 - ERROR - CustomException: Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [27] with message: [Failed to download data]
+2025-09-14 16:18:50 - INFO - Data Ingestion DONE.
+2025-09-14 16:19:28 - INFO - Succesfully read the YAML file
+2025-09-14 16:19:28 - INFO - Data Ingestion Started
+2025-09-14 16:19:28 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:19:28 - ERROR - Error while downloading data from GCP
+2025-09-14 16:19:28 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 16:19:28 - INFO - Data Ingestion DONE...
+2025-09-14 16:20:23 - INFO - Succesfully read the YAML file
+2025-09-14 16:20:23 - INFO - Data Ingestion Started
+2025-09-14 16:20:23 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:20:23 - ERROR - Error while downloading data from GCP
+2025-09-14 16:20:23 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 16:20:23 - INFO - Data Ingestion DONE...
+2025-09-14 16:21:38 - INFO - Succesfully read the YAML file
+2025-09-14 16:21:38 - INFO - Data Ingestion Started
+2025-09-14 16:21:38 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:21:39 - ERROR - Error while downloading data from GCP
+2025-09-14 16:21:39 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 16:21:39 - INFO - Data Ingestion DONE...
+2025-09-14 16:22:53 - INFO - Succesfully read the YAML file
+2025-09-14 16:23:10 - INFO - Data Ingestion Started
+2025-09-14 16:23:10 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:23:43 - ERROR - Error while downloading data from GCP
+2025-09-14 16:23:43 - ERROR - CustomException : Error occurred in script: [c:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 16:23:43 - INFO - Data Ingestion DONE...
+2025-09-14 16:25:04 - INFO - Succesfully read the YAML file
+2025-09-14 16:25:06 - INFO - Data Ingestion Started
+2025-09-14 16:25:06 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:25:55 - ERROR - Error while downloading data from GCP
+2025-09-14 16:25:55 - ERROR - CustomException : Error occurred in script: [c:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 16:25:55 - INFO - Data Ingestion DONE...
+2025-09-14 16:26:27 - INFO - Succesfully read the YAML file
+2025-09-14 16:26:28 - INFO - Data Ingestion Started
+2025-09-14 16:26:28 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:33:54 - INFO - Data Ingestion DONE...
+2025-09-14 16:34:03 - INFO - Succesfully read the YAML file
+2025-09-14 16:34:03 - INFO - Data Ingestion Started
+2025-09-14 16:34:03 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:34:04 - ERROR - Error while downloading data from GCP
+2025-09-14 16:34:04 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 16:34:04 - INFO - Data Ingestion DONE...
+2025-09-14 16:37:08 - INFO - Succesfully read the YAML file
+2025-09-14 16:37:08 - INFO - Data Ingestion Started
+2025-09-14 16:37:08 - INFO - Starting Data Ingestion Process....
+2025-09-14 16:37:13 - ERROR - Error while downloading data from GCP
+2025-09-14 16:37:13 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 16:37:13 - INFO - Data Ingestion DONE...
+2025-09-14 20:00:23 - INFO - Succesfully read the YAML file
+2025-09-14 20:00:23 - INFO - Data Ingestion Started
+2025-09-14 20:00:23 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:00:24 - ERROR - Error while downloading data from GCP
+2025-09-14 20:00:24 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 20:00:24 - INFO - Data Ingestion DONE...
+2025-09-14 20:01:07 - INFO - Succesfully read the YAML file
+2025-09-14 20:01:07 - INFO - Data Ingestion Started
+2025-09-14 20:01:07 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:01:08 - ERROR - Error while downloading data from GCP
+2025-09-14 20:01:08 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 20:01:08 - INFO - Data Ingestion DONE...
+2025-09-14 20:03:48 - INFO - Succesfully read the YAML file
+2025-09-14 20:03:48 - INFO - Data Ingestion Started
+2025-09-14 20:03:48 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:03:51 - ERROR - Error while downloading data from GCP
+2025-09-14 20:03:51 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 20:03:51 - INFO - Data Ingestion DONE...
+2025-09-14 20:06:54 - INFO - Succesfully read the YAML file
+2025-09-14 20:06:54 - INFO - Data Ingestion Started
+2025-09-14 20:06:54 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:06:54 - ERROR - Error while downloading data from GCP
+2025-09-14 20:06:54 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 20:06:54 - INFO - Data Ingestion DONE...
+2025-09-14 20:07:38 - INFO - Succesfully read the YAML file
+2025-09-14 20:07:38 - INFO - Data Ingestion Started
+2025-09-14 20:07:38 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:07:38 - ERROR - Error while downloading data from GCP
+2025-09-14 20:07:38 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 20:07:38 - INFO - Data Ingestion DONE...
+2025-09-14 20:10:28 - INFO - Succesfully read the YAML file
+2025-09-14 20:10:28 - INFO - Data Ingestion Started
+2025-09-14 20:10:28 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:10:28 - ERROR - Error while downloading data from GCP
+2025-09-14 20:10:28 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 20:10:28 - INFO - Data Ingestion DONE...
+2025-09-14 20:15:59 - INFO - Succesfully read the YAML file
+2025-09-14 20:15:59 - INFO - Data Ingestion Started
+2025-09-14 20:15:59 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:16:00 - ERROR - Error while downloading data from GCP
+2025-09-14 20:16:00 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 20:16:00 - INFO - Data Ingestion DONE...
+2025-09-14 20:17:15 - INFO - Succesfully read the YAML file
+2025-09-14 20:17:15 - INFO - Data Ingestion Started
+2025-09-14 20:17:15 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:17:16 - ERROR - Error while downloading data from GCP
+2025-09-14 20:17:16 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [35] with message: [Failed to download data]
+2025-09-14 20:17:16 - INFO - Data Ingestion DONE...
+2025-09-14 20:20:15 - INFO - Succesfully read the YAML file
+2025-09-14 20:20:15 - INFO - Data Ingestion Started
+2025-09-14 20:20:15 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:20:15 - ERROR - Error while downloading data from GCP
+2025-09-14 20:20:15 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 20:20:15 - INFO - Data Ingestion DONE...
+2025-09-14 20:23:06 - INFO - Succesfully read the YAML file
+2025-09-14 20:23:06 - INFO - Data Ingestion Started
+2025-09-14 20:23:06 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:23:06 - ERROR - Error while downloading data from GCP
+2025-09-14 20:23:06 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 20:23:06 - INFO - Data Ingestion DONE...
+2025-09-14 20:24:25 - INFO - Succesfully read the YAML file
+2025-09-14 20:24:25 - INFO - Data Ingestion Started
+2025-09-14 20:24:25 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:24:25 - ERROR - Error while downloading data from GCP
+2025-09-14 20:24:25 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 20:24:25 - INFO - Data Ingestion DONE...
+2025-09-14 20:25:59 - INFO - Succesfully read the YAML file
+2025-09-14 20:25:59 - INFO - Data Ingestion Started
+2025-09-14 20:25:59 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:25:59 - ERROR - Error while downloading data from GCP
+2025-09-14 20:25:59 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [23] with message: [Failed to download data]
+2025-09-14 20:25:59 - INFO - Data Ingestion DONE...
+2025-09-14 20:26:36 - INFO - Succesfully read the YAML file
+2025-09-14 20:26:36 - INFO - Data Ingestion Started
+2025-09-14 20:26:36 - INFO - Starting Data Ingestion Process....
+2025-09-14 20:26:36 - INFO - Data Ingestion DONE...
+2025-09-14 21:19:07 - INFO - Succesfully read the YAML file
+2025-09-14 21:19:07 - INFO - Data Ingestion Initialized
+2025-09-14 21:19:07 - INFO - Starting Data Ingestion Process....
+2025-09-14 21:19:07 - ERROR - Error while downloading/loading data from GCP
+2025-09-14 21:19:07 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [24] with message: [Failed to download/load data]
+2025-09-14 21:19:07 - INFO - Data Ingestion DONE...
+2025-09-14 21:21:29 - INFO - Succesfully read the YAML file
+2025-09-14 21:21:29 - INFO - Data Ingestion Initialized
+2025-09-14 21:21:29 - INFO - Starting Data Ingestion Process....
+2025-09-14 21:21:29 - ERROR - Error while downloading/loading data from GCP
+2025-09-14 21:21:29 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [24] with message: [Failed to download/load data]
+2025-09-14 21:21:29 - INFO - Data Ingestion DONE...
+2025-09-14 21:28:08 - INFO - Succesfully read the YAML file
+2025-09-14 21:28:08 - INFO - Data Ingestion Initialized
+2025-09-14 21:28:08 - INFO - Starting Data Ingestion Process....
+2025-09-14 21:28:20 - ERROR - Error while downloading/loading data from GCP
+2025-09-14 21:28:20 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [24] with message: [Failed to download/load data]
+2025-09-14 21:28:21 - INFO - Data Ingestion DONE...
+2025-09-14 21:35:09 - INFO - Succesfully read the YAML file
+2025-09-14 21:35:09 - INFO - Data Ingestion Initialized
+2025-09-14 21:35:09 - INFO - Starting Data Ingestion Process....
+2025-09-14 21:35:21 - ERROR - Error while downloading/loading data from GCP
+2025-09-14 21:35:21 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [24] with message: [Failed to download/load data]
+2025-09-14 21:35:21 - INFO - Data Ingestion DONE...
+2025-09-14 22:02:14 - INFO - Succesfully read the YAML file
+2025-09-14 22:02:14 - INFO - Data Ingestion Initialized
+2025-09-14 22:02:14 - INFO - Starting Data Ingestion Process....
+2025-09-14 22:02:26 - ERROR - Error while downloading/loading data from GCP
+2025-09-14 22:02:26 - ERROR - CustomException : Error occurred in script: [C:\Users\ATN\Desktop\Daily Class\annime_recommendation_project\src\data_ingestion.py] at line number: [24] with message: [Failed to download/load data]
+2025-09-14 22:02:26 - INFO - Data Ingestion DONE...
